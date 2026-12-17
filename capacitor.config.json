@@ -1,0 +1,8 @@
+{
+  "appId": "com.medibook.app",
+  "appName": "MediBook",
+  "webDir": "www",
+  "server": {
+    "cleartext": true
+  }
+}
